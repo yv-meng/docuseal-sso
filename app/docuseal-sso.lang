@@ -1,0 +1,181 @@
+[zh-cn]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: DocuSeal 的 TOS 认证网关、访问审计与 webhook 事件入口；把提交/签署人/模板/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: DocuSeal 的 TOS 认证网关、访问审计与 webhook 事件入口；把提交/签署人/模板/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: DocuSeal 的 TOS 认证网关、访问审计与 webhook 事件入口；把提交/签署人/模板/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: DocuSeal 的 TOS 认证网关、访问审计与 webhook 事件入口；把提交/签署人/模板/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "DocuSeal Sign Hub"
+auth = "Awa"
+descript = "DocuSeal Sign Hub: TOS-authenticated gateway, access audit and webhook event bridge for DocuSeal. Normalizes submission, submitter, template, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/docuseal-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
