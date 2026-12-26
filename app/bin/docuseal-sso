@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 /usr/local/docuseal-sso/bin/gateway_server.py --app docuseal-sso --adapter docuseal
